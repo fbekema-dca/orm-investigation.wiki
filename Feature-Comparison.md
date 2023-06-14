@@ -16,7 +16,7 @@
   - cost to replace in existing projects
   - developers must manage transactions themselves
 
-# EF6
+# Entity Framework 6
 - **Pros**
   - it's what the product already supports
   - better code completion support due to entity data models
@@ -33,7 +33,7 @@
   - harder to debug when things go wrong
   - supports lazy loading
 
-# EF Core
+# Entity Framework Core
 - **Pros**
   - better code completion support due to entity data models
   - avoids most common SQL injection attacks

@@ -1,5 +1,5 @@
 # Dapper
-## PROs
+- PROs
   - simpler to use and easier to learn for onboarding developers
   - easy to learn for existing developers
   - a lightweight library
@@ -9,7 +9,7 @@
   - full control over the SQL statements
   - no change tracking
 
-## CONs
+- CONs
   - invalid queries are identified at runtime instead of compile-time
   - more prone to SQL injection attacks if used incorrectly
   - no change tracking
@@ -17,7 +17,7 @@
   - developers must manage transactions themselves
 
 # EF6
-## PROs
+- PROs
   - it's what the product already supports
   - better code completion support due to entity data models
   - invalid queries are identified at compile-time instead of runtime
@@ -25,7 +25,7 @@
   - change tracking
   - supports lazy loading
   - provides caching of data
-## CONs
+- CONs
   - it's deprecated and no longer being maintained
   - it's a heavyweight framework
   - overhead of creating entity models (clunky EdmGen.exe tool for autogenerate)
@@ -34,7 +34,7 @@
   - supports lazy loading
 
 # EF Core
-## PROs
+- PROs
   - better code completion support due to entity data models
   - avoids most common SQL injection attacks
   - change tracking
@@ -48,7 +48,7 @@
   - translates well to OData and GraphQL APIs with minimal coding required
   - quicker to migrate existing code to from EF 6
 
-## CONs
+- CONs
   - it's a heavyweight framework
   - overhead of creating entity models (dotnet ef scaffold tool a little friendlier)
   - steeper learning curve

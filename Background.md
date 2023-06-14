@@ -7,5 +7,5 @@ Frameworks for consideration in this investigation are:
 - Entity Framework Core
 
 # Contributors
-- Syed Ali Abbas Rizvi <srizvi@data.com.au>
-- Francis Bekema <fbekema@data.com.au>
+- Syed Ali Abbas Rizvi <<srizvi@data.com.au>>
+- Francis Bekema <<fbekema@data.com.au>>

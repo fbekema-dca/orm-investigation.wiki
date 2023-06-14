@@ -7,7 +7,6 @@
   - caches commonly used query statements to reduce overhead
   - more flexible mapping to multiple models
   - full control over the SQL statements
-  - no change tracking
 
 - **Cons**
   - invalid queries are identified at runtime instead of compile-time
